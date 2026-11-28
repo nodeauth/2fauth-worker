@@ -2,9 +2,6 @@
 # Ignore node_modules directory in all folders
 node_modules/
 **/node_modules/
-# Ignore package-lock.json as it can cause conflicts in some workflows
-package-lock.json
-**/package-lock.json
 
 # Build outputs
 # Production build artifacts
@@ -61,7 +58,7 @@ yarn-error.log*
 .actrc
 .event
 # Test related
-.test/
+.example/
 tests/
 data/
 **/tests/

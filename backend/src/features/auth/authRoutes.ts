@@ -62,6 +62,9 @@ auth.post('/callback/:provider', rateLimit({
     max: SECURITY_CONFIG.MAX_LOGIN_ATTEMPTS,
 }), async (c) => {
     const providerName = c.req.param('provider');
+    if (!providerName) {
+        throw new AppError('missing_fields', 400);
+    }
     const body = await c.req.json();
 
     // --- State 闭环校验开始 ---
@@ -245,6 +248,9 @@ auth.get('/webauthn/credentials', authMiddleware, async (c) => {
 // 6. 删除凭证 (需已登录)
 auth.delete('/webauthn/credentials/:id', authMiddleware, async (c) => {
     const credentialId = c.req.param('id');
+    if (!credentialId) {
+        throw new AppError('passkey_not_found', 404);
+    }
     const service = getWebAuthnService(c);
     const result = await service.deleteCredential(credentialId);
     return c.json(result);
@@ -253,6 +259,9 @@ auth.delete('/webauthn/credentials/:id', authMiddleware, async (c) => {
 // 7. 更新凭证 (需已登录)
 auth.put('/webauthn/credentials/:id', authMiddleware, async (c) => {
     const credentialId = c.req.param('id');
+    if (!credentialId) {
+        throw new AppError('passkey_not_found', 404);
+    }
     const body = await c.req.json();
     const { name } = body;
     if (!name) {
