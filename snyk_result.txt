@@ -1,0 +1,71 @@
+Testing  (package-lock.json) ...
+
+Open Security issues: 0
+
+╭───────────────────────────────────────────────────────────────────────╮
+│ Test Summary                                                          │
+│                                                                       │
+│   Organization:                                                       │
+│   Test type:         Software Composition Analysis                    │
+│   Project name:      2fauth-worker                                    │
+│   Project path:      /home/runner/work/2fauth-worker/2fauth-worker    │
+│   Target file:       package-lock.json                                │
+│                                                                       │
+│   Total security issues: 0                                            │
+╰───────────────────────────────────────────────────────────────────────╯
+
+─────────────────────────────────────────────────────
+
+Testing  (backend/package-lock.json) ...
+
+Tested 102 dependencies for known issues, found 0 issues, 0 vulnerable paths.
+
+Open Security issues: 0
+
+╭───────────────────────────────────────────────────────────────────────╮
+│ Test Summary                                                          │
+│                                                                       │
+│   Organization:                                                       │
+│   Test type:         Software Composition Analysis                    │
+│   Project name:      backend                                          │
+│   Project path:      /home/runner/work/2fauth-worker/2fauth-worker    │
+│   Target file:       backend/package-lock.json                        │
+│                                                                       │
+│   Total security issues: 0                                            │
+╰───────────────────────────────────────────────────────────────────────╯
+
+─────────────────────────────────────────────────────
+
+Testing  (frontend/package-lock.json) ...
+
+Tested 170 dependencies for known issues, found 0 issues, 0 vulnerable paths.
+
+Open Security issues: 0
+
+╭───────────────────────────────────────────────────────────────────────╮
+│ Test Summary                                                          │
+│                                                                       │
+│   Organization:                                                       │
+│   Test type:         Software Composition Analysis                    │
+│   Project name:      frontend                                         │
+│   Project path:      /home/runner/work/2fauth-worker/2fauth-worker    │
+│   Target file:       frontend/package-lock.json                       │
+│                                                                       │
+│   Total security issues: 0                                            │
+╰───────────────────────────────────────────────────────────────────────╯
+
+─────────────────────────────────────────────────────
+
+╭───────────────────────────────────────────────────────╮
+│ Overall Test Summary                                  │
+│                                                       │
+│   Organization:                                       │
+│   Test type:         Software Composition Analysis    │
+│   Projects tested:   3 projects                       │
+╰───────────────────────────────────────────────────────╯
+
+💡 Tip
+
+   To view ignored issues, use the --include-ignores option.
+                                                            
+

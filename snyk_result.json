@@ -1,0 +1,95 @@
+[
+  {
+    "dependencyCount": 0,
+    "displayTargetFile": "package-lock.json",
+    "filesystemPolicy": false,
+    "filtered": {
+      "ignore": [],
+      "patch": []
+    },
+    "hasUnknownVersions": false,
+    "ignoreSettings": {
+      "adminOnly": false,
+      "autoApproveIgnores": false,
+      "disregardFilesystemIgnores": false,
+      "reasonRequired": false
+    },
+    "isPrivate": true,
+    "licensesPolicy": {
+      "orgLicenseRules": null,
+      "severities": null
+    },
+    "ok": true,
+    "org": "ebfd8893-3225-4d90-a29e-66c3c853b391",
+    "packageManager": "npm",
+    "path": "/home/runner/work/2fauth-worker/2fauth-worker",
+    "policy": "",
+    "projectName": "2fauth-worker",
+    "summary": "No known vulnerabilities",
+    "targetFile": "",
+    "uniqueCount": 0,
+    "vulnerabilities": []
+  },
+  {
+    "dependencyCount": 102,
+    "displayTargetFile": "backend/package-lock.json",
+    "filesystemPolicy": false,
+    "filtered": {
+      "ignore": [],
+      "patch": []
+    },
+    "hasUnknownVersions": false,
+    "ignoreSettings": {
+      "adminOnly": false,
+      "autoApproveIgnores": false,
+      "disregardFilesystemIgnores": false,
+      "reasonRequired": false
+    },
+    "isPrivate": true,
+    "licensesPolicy": {
+      "orgLicenseRules": null,
+      "severities": null
+    },
+    "ok": true,
+    "org": "ebfd8893-3225-4d90-a29e-66c3c853b391",
+    "packageManager": "npm",
+    "path": "/home/runner/work/2fauth-worker/2fauth-worker",
+    "policy": "",
+    "projectName": "backend",
+    "summary": "No known vulnerabilities",
+    "targetFile": "",
+    "uniqueCount": 0,
+    "vulnerabilities": []
+  },
+  {
+    "dependencyCount": 170,
+    "displayTargetFile": "frontend/package-lock.json",
+    "filesystemPolicy": false,
+    "filtered": {
+      "ignore": [],
+      "patch": []
+    },
+    "hasUnknownVersions": false,
+    "ignoreSettings": {
+      "adminOnly": false,
+      "autoApproveIgnores": false,
+      "disregardFilesystemIgnores": false,
+      "reasonRequired": false
+    },
+    "isPrivate": true,
+    "licensesPolicy": {
+      "orgLicenseRules": null,
+      "severities": null
+    },
+    "ok": true,
+    "org": "ebfd8893-3225-4d90-a29e-66c3c853b391",
+    "packageManager": "npm",
+    "path": "/home/runner/work/2fauth-worker/2fauth-worker",
+    "policy": "",
+    "projectName": "frontend",
+    "summary": "No known vulnerabilities",
+    "targetFile": "",
+    "uniqueCount": 0,
+    "vulnerabilities": []
+  }
+]
